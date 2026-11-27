@@ -13,7 +13,13 @@ Xiaotong Zhao is currently a Research Associate in the Department of Systems Eng
 
 Email: xiaotongzhao@cuhk.edu.hk
 
+Awards
+======
+1. IEEE Signal Processing Society Young Author Best Paper Award, 2026.
+2. Huawei Technical Cooperation Achievement Transformation Award (2nd Prize), 2022.
+3. Huawei Outstanding Technical Achievement Award, 2021.
 
+   
 Selected Publications
 ======
 1. **X. Zhao**, M. Li, Y. -F. Liu, Q. Shi, and A. M. C. So, "Optimal Low-Dimensional Structures of ISAC Beamforming: Theory and Efficient Algorithms," *IEEE Transactions on Signal Processing*, Aug. 2026.
