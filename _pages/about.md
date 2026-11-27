@@ -22,7 +22,7 @@ Awards
    
 Selected Publications
 ======
-1. **X. Zhao**, S. Lu, Q. Shi and Z. -Q. Luo, "Rethinking WMMSE: Can Its Complexity Scale Linearly With the Number of BS Antennas?," *IEEE Transactions on Signal Processing*, Feb. 2023. **(ESI Highly Cited Paper)**
+1. **X. Zhao**, S. Lu, Q. Shi and Z. -Q. Luo, "Rethinking WMMSE: Can Its Complexity Scale Linearly With the Number of BS Antennas?," *IEEE Transactions on Signal Processing*, Feb. 2023. **(SPS Young Author Best Paper Award, 2026. ESI Highly Cited Paper)**
 2. **X. Zhao** and Q. Shi, "A Universal Low-Dimensional Subspace Structure in Beamforming Design: Theory and Applications," *IEEE Transactions on Signal Processing*, Apr. 2025.
 3. **X. Zhao**, M. Li, Y. -F. Liu, Q. Shi and A. M. -C. So, "Optimal Low-Dimensional Structures of ISAC Beamforming: Theory and Efficient Algorithms," *IEEE Transactions on Signal Processing*, Aug. 2026.
 4. **X. Zhao**, M. Li, B. Wang, E. Song, T. -H. Chang and Q. Shi, "Efficient LMMSE Equalization for Massive MIMO Systems Under Decentralized Baseband Processing Architecture," *IEEE Journal on Selected Areas in Communications*, Mar. 2025.
