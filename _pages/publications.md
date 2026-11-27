@@ -6,12 +6,21 @@ author_profile: true
 ---
 
 <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>  
+
+2026
+====
+1. **X. Zhao**, M. Li, Y. -F. Liu, Q. Shi and A. M. -C. So, "Optimal Low-Dimensional Structures of ISAC Beamforming: Theory and Efficient Algorithms," *IEEE Transactions on Signal Processing*, Aug. 2026.
+2. X. Wang, Y. Liu, **X. Zhao**, Q. Shi and Y. Yang, "On Stochastic Beamforming for Ergodic Sum-Rate Maximization in Cooperative Transmission Systems," *IEEE Transactions on Signal Processing*, Jan. 2026
+
  
 2025
 ====
 1. **X. Zhao** and Q. Shi, “A Universal Low-Dimensional Subspace Structure in Beamforming Design: Theory and Applications,” *IEEE Transactions on Signal Processing*, Apr. 2025.
 2. **X. Zhao**, M. Li, B. Wang, E. Song, T. -H. Chang and Q. Shi, “Efficient LMMSE Equalization for Massive MIMO Systems Under Decentralized Baseband Processing Architecture,” *IEEE Journal on Selected Areas in Communications*, Mar. 2025.
-3. X. Guan, **X. Zhao**, Y. Liu, F. Xu and Q. Shi, "On Group-Level Precoding for Multi-Subcarrier MU-MIMO Systems," *IEEE Transactions on Wireless Communications*, , Jan. 2025.
+3. X. Wang, F. Xu, **X. Zhao**, J. Wang, Y. Li and Q. Shi, "Joint Beamforming and Data Stream Allocation for Non-Coherent Joint Transmission," *IEEE Transactions on Communications*, Dec. 2025.
+4. X. Guan, **X. Zhao**, Y. Liu, F. Xu and Q. Shi, "On Group-Level Precoding for Multi-Subcarrier MU-MIMO Systems," *IEEE Transactions on Wireless Communications*, Jan. 2025.
+5. **X. Zhao**, S. Gao, L. Liang and Q. Shi, "A Star-Chain Hybrid Decentralized Baseband Processing Architecture for XL-MIMO Systems," *2025 IEEE/CIC International Conference on Communications in China (ICCC)*, Shanghai, China, 2025.
+6. J. Li, B. Li, Y. Zhang, **X. Zhao**, M. Ye and X. Ding, "Optimized Spatio-Temporal Aware Seismic Signal Reconstruction," *IEEE Transactions on Geoscience and Remote Sensing*, July 2025.
 
 
 
