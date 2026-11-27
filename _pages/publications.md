@@ -35,7 +35,7 @@ author_profile: true
 1.  X. Wang, **X. Zhao**, J. Wang and Q. Shi, "WMMSE Beamforming for User-Centric Cell-Free Networks with Non-Coherent Joint Transmission," in *IEEE Global Communications Conference (GLOBECOM)*, Kuala Lumpur, Malaysia, 2023.
 2. J. Li, **X. Zhao**, and B. Du, "Landslide-Induced Seismic Signal Clustering With Outlier Removal," *IEEE Geoscience and Remote Sensing Letters*, Oct. 2023.
 3. **X. Zhao**, M. Li, Y. Liu, T. -H. Chang and Q. Shi, "Communication-Efficient Decentralized Linear Precoding for Massive MU-MIMO Systems," *IEEE Transactions on Signal Processing*, Oct. 2023.
-4. **X. Zhao**, S. Lu, Q. Shi and Z. -Q. Luo, "Rethinking WMMSE: Can Its Complexity Scale Linearly With the Number of BS Antennas?," *IEEE Transactions on Signal Processing*, Feb. 2023.
+4. **X. Zhao**, S. Lu, Q. Shi and Z. -Q. Luo, "Rethinking WMMSE: Can Its Complexity Scale Linearly With the Number of BS Antennas?," *IEEE Transactions on Signal Processing*, Feb. 2023. **(ESI Highly Cited Paper)**
 
 
 2022
